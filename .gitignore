@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (too large for GitHub — download separately)
+data/
+*.data
+*.npz
+*.npy
+*-ubyte
+*.gz
+*.idx
+
+# small CSVs are fine (weights, result tables)
+!weights_*.csv
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Zip archives and other packaged submissions
+*.zip
