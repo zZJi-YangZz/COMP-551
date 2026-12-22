@@ -1,27 +1,27 @@
 # COMP 551 — Applied Machine Learning (Fall 2025, McGill)
 
-四个 mini-project 的完整提交：代码、图表、报告。
+Full submissions for the four mini-projects: code, figures, and reports.
 
-> **说明**：数据集未随仓库提交（Fashion-MNIST、WOS 语料等原始数据体积过大，会在 `.gitignore` 中被忽略）。
-> 运行 notebook 前请按各文件夹里 README / notebook 的说明把数据放回 `data/`。
+> **Notes**: Datasets are not included in this repository (raw data such as Fashion-MNIST and the WOS corpus is too large, so they are ignored in `.gitignore`).
+> Before running the notebooks, put the data back under `data/` following the instructions in each folder's README / notebook.
 
-## 目录结构
+## Repository Structure
 
-| 文件夹 | 主题 | 主要内容 |
+| Folder | Topic | Contents |
 |---|---|---|
-| `A1/` | Linear & Logistic Regression（从零实现） | Parkinson's / Breast Cancer 数据集；解析解 + mini-batch SGD；特征权重、学习曲线、batch size 与学习率扫描；`src/` 里是模型实现 |
-| `A2/` | 高斯基函数、偏差-方差分解 | 基函数回归、闭式解、模型选择（训练/验证误差）、L1/L2 正则、偏差-方差分解 |
-| `A3/` | 神经网络图像分类（Fashion-MNIST） | MLP 层数对比、激活函数、L1/L2 正则、未归一化输入的对比实验 |
-| `A4/` | 文本分类与 LSTM / BERT | 词表构建、LSTM（随机嵌入 / GloVe）、注意力可视化、BERT 微调对比 |
+| `A1/` | Linear & Logistic Regression (from scratch) | Parkinson's / Breast Cancer datasets; analytical solution + mini-batch SGD; feature weights, learning curves, batch-size and learning-rate sweeps; model implementations in `src/` |
+| `A2/` | Gaussian basis functions, bias–variance decomposition | Basis-function regression, closed-form solution, model selection (training/validation error), L1/L2 regularization, bias–variance decomposition |
+| `A3/` | Neural-network image classification (Fashion-MNIST) | MLP depth comparison, activation functions, L1/L2 regularization, experiments with non-normalized inputs |
+| `A4/` | Text classification and LSTM / BERT | Vocabulary construction, LSTM (random embeddings / GloVe), attention visualization, BERT fine-tuning comparison |
 
-每个文件夹里都有：
+Each folder contains:
 
-- `*.ipynb` —— 源代码 notebook（含已运行的输出）
-- `figures/` —— 实验图表
-- `writeup.pdf` —— 该项目报告
-- `requirements.txt` —— 依赖（A1 单独列出，A2–A4 共用一套）
+- `*.ipynb` — source notebooks (with executed outputs)
+- `figures/` — experiment plots
+- `writeup.pdf` — report for that project
+- `requirements.txt` — dependencies (listed separately for A1; A2–A4 share one set)
 
-## 快速开始
+## Quick Start
 
 ```bash
 git clone https://github.com/zZJi-YangZz/COMP-551.git
@@ -30,9 +30,9 @@ pip install -r A1/requirements.txt
 jupyter lab
 ```
 
-## 课程信息
+## Course Information
 
-- 课程：COMP 551 — Applied Machine Learning
-- 学期：2025 Fall, McGill University
+- Course: COMP 551 — Applied Machine Learning
+- Term: Fall 2025, McGill University
 
-本仓库为作者本人作业留档，仅供学习参考。请勿直接抄用，遵守课程学术诚信规定。
+This repository is a personal archive of coursework, for study reference only. Please do not copy it directly, and follow your course's academic-integrity policy.
